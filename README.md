@@ -76,7 +76,7 @@ flutter run
 
 ### Release builds (Android)
 
-`android/app/build.gradle` reads signing details from `android/key.properties`, which is not in the repository. Create your own upload keystore and `key.properties` before running `flutter build appbundle`. Do not reuse the keystore file that happens to be tracked in this repo.
+`android/app/build.gradle` reads signing details from `android/key.properties`, which is not in the repository. Create your own upload keystore and `key.properties` before running `flutter build appbundle`. An earlier upload keystore was once committed here; treat it as compromised and do not reuse it.
 
 To point the app at a different site, change `appUrl` in `lib/src/Config/AppConstants.dart`.
 
